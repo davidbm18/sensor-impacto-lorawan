@@ -7,7 +7,7 @@
   Adicionalmente, o dispositivo envia transmissões periódicas de integridade e estado da bateria (*heartbeat*), poderá integrar tecnologia NFC para leitura de dados e parametrização local sem fios e sem consumo de energia da bateria. Este sensor é dimensionado para assegurar uma autonomia operacional superior a 5 anos.
 
 ---
-Apresentação_4_11
+
 ## 📂 Estrutura do Repositório
 
 ```text

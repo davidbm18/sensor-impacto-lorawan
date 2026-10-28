@@ -11,12 +11,12 @@
 ## 📂 Estrutura do Repositório
 
 ```text
-├── Aplicação Leitura cmd/       # Código para captar informação da TTN dos sensores de teste
-├── Apresentações/               # Apresentações de acompanhamento do projeto
-├── Datasheets/                  # Documentação técnica e especificações
-├── Estudo Inicial/              # Análise de estado da arte, requisitos e estudos preliminares
-├── Proposta Inicial/            # PVD sobre o projeto
-└── README.md                    # Visão geral do projeto
+├── Aplicação Leitura cmd                   # Código para captar informação da TTN dos sensores de teste
+├── Apresentações/Apresentação_14_10        # Apresentações de acompanhamento do projeto
+├── Datasheets                              # Documentação técnica e especificações
+├── Estudo Inicial                          # Análise de estado da arte, requisitos e estudos preliminares
+├── Proposta Inicial                        # PVD sobre o projeto
+└── README.md                               # Visão geral do projeto
 ```
 ---
 

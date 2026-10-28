@@ -7,12 +7,13 @@
   Adicionalmente, o dispositivo envia transmissões periódicas de integridade e estado da bateria (*heartbeat*), poderá integrar tecnologia NFC para leitura de dados e parametrização local sem fios e sem consumo de energia da bateria. Este sensor é dimensionado para assegurar uma autonomia operacional superior a 5 anos.
 
 ---
-
+Apresentação_4_11
 ## 📂 Estrutura do Repositório
 
 ```text
 ├── Aplicação Leitura cmd                   # Código para captar informação da TTN dos sensores de teste
-├── Apresentações/Apresentação_14_10        # Apresentações de acompanhamento do projeto
+├── Apresentação_4_11                       # Apresentação e Coisas para a mesma
+├── Apresentações/Apresentação_14_10        # Apresentação e Coisas para a mesma
 ├── Datasheets                              # Documentação técnica e especificações
 ├── Estudo Inicial                          # Análise de estado da arte, requisitos e estudos preliminares
 ├── Proposta Inicial                        # PVD sobre o projeto

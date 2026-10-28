@@ -1,0 +1,54 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.6.6 Chrome/144.0.7559.236 Electron/40.8.4 Safari/537.36" version="29.6.6">
+  <diagram name="Página-1" id="v2M7scfA__tyDOOpwCh4">
+    <mxGraphModel dx="1042" dy="626" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Xsh-7NW97KkTC2KVR-sa-5" edge="1" parent="1" source="Xsh-7NW97KkTC2KVR-sa-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="Xsh-7NW97KkTC2KVR-sa-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Xsh-7NW97KkTC2KVR-sa-15" connectable="0" parent="Xsh-7NW97KkTC2KVR-sa-5" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="I2C" vertex="1">
+          <mxGeometry relative="1" x="0.5863" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Xsh-7NW97KkTC2KVR-sa-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="Sensor" vertex="1">
+          <mxGeometry height="80" width="160" x="40" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Xsh-7NW97KkTC2KVR-sa-8" edge="1" parent="1" source="Xsh-7NW97KkTC2KVR-sa-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="Xsh-7NW97KkTC2KVR-sa-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Xsh-7NW97KkTC2KVR-sa-16" connectable="0" parent="Xsh-7NW97KkTC2KVR-sa-8" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="LoRa" vertex="1">
+          <mxGeometry relative="1" x="-0.006" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Xsh-7NW97KkTC2KVR-sa-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="Microcontroller" vertex="1">
+          <mxGeometry height="80" width="160" x="240" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="Xsh-7NW97KkTC2KVR-sa-6" edge="1" parent="1" source="Xsh-7NW97KkTC2KVR-sa-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="Xsh-7NW97KkTC2KVR-sa-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Xsh-7NW97KkTC2KVR-sa-13" connectable="0" parent="Xsh-7NW97KkTC2KVR-sa-6" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;" value="3.3 V" vertex="1">
+          <mxGeometry relative="1" x="0.606" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Xsh-7NW97KkTC2KVR-sa-7" edge="1" parent="1" source="Xsh-7NW97KkTC2KVR-sa-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="Xsh-7NW97KkTC2KVR-sa-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Xsh-7NW97KkTC2KVR-sa-9" connectable="0" parent="Xsh-7NW97KkTC2KVR-sa-7" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;" value="VCC" vertex="1">
+          <mxGeometry relative="1" x="0.045" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Xsh-7NW97KkTC2KVR-sa-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="Power Supply" vertex="1">
+          <mxGeometry height="80" width="160" x="40" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="Xsh-7NW97KkTC2KVR-sa-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="Gateway" vertex="1">
+          <mxGeometry height="80" width="160" x="480" y="200" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -23,9 +23,9 @@
 
 ## 👥 Equipa
 
-* **Bruno Falque** — falquebruno@ua.pt
-* **David Monteiro** — davidbm@ua.pt
 * **Nuno Gonçalves** — nuno.machado@ua.pt
+* **David Monteiro** — davidbm@ua.pt
+* **Bruno Falque** — falquebruno@ua.pt
 * **Quevin Maciel** — quevinlm27@ua.pt
 
 ---

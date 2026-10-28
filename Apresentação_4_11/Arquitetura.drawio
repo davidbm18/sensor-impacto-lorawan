@@ -4,23 +4,26 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="Xsh-7NW97KkTC2KVR-sa-5" edge="1" parent="1" source="Xsh-7NW97KkTC2KVR-sa-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="Xsh-7NW97KkTC2KVR-sa-2">
+        <mxCell id="h_lV6EA3VIGj4B8JHDCl-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 8;" value="" vertex="1">
+          <mxGeometry height="400" width="450" x="20" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="h_lV6EA3VIGj4B8JHDCl-1" edge="1" parent="1" source="Xsh-7NW97KkTC2KVR-sa-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" target="Xsh-7NW97KkTC2KVR-sa-2">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="Xsh-7NW97KkTC2KVR-sa-15" connectable="0" parent="Xsh-7NW97KkTC2KVR-sa-5" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="I2C" vertex="1">
-          <mxGeometry relative="1" x="0.5863" as="geometry">
-            <mxPoint as="offset" />
+        <mxCell id="h_lV6EA3VIGj4B8JHDCl-2" connectable="0" parent="h_lV6EA3VIGj4B8JHDCl-1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Wake-up" vertex="1">
+          <mxGeometry relative="1" x="0.62" as="geometry">
+            <mxPoint y="-13" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="Xsh-7NW97KkTC2KVR-sa-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="Sensor" vertex="1">
           <mxGeometry height="80" width="160" x="40" y="80" as="geometry" />
         </mxCell>
-        <mxCell id="Xsh-7NW97KkTC2KVR-sa-8" edge="1" parent="1" source="Xsh-7NW97KkTC2KVR-sa-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="Xsh-7NW97KkTC2KVR-sa-4">
+        <mxCell id="Xsh-7NW97KkTC2KVR-sa-8" edge="1" parent="1" source="Xsh-7NW97KkTC2KVR-sa-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;dashed=1;" target="Xsh-7NW97KkTC2KVR-sa-4">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="Xsh-7NW97KkTC2KVR-sa-16" connectable="0" parent="Xsh-7NW97KkTC2KVR-sa-8" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="LoRa" vertex="1">
+        <mxCell id="Xsh-7NW97KkTC2KVR-sa-16" connectable="0" parent="Xsh-7NW97KkTC2KVR-sa-8" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="LoRaWAN (Wireless/RF)" vertex="1">
           <mxGeometry relative="1" x="-0.006" y="-1" as="geometry">
-            <mxPoint as="offset" />
+            <mxPoint x="-5" y="9" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="Xsh-7NW97KkTC2KVR-sa-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="Microcontroller" vertex="1">
@@ -29,7 +32,7 @@
         <mxCell id="Xsh-7NW97KkTC2KVR-sa-6" edge="1" parent="1" source="Xsh-7NW97KkTC2KVR-sa-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="Xsh-7NW97KkTC2KVR-sa-2">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="Xsh-7NW97KkTC2KVR-sa-13" connectable="0" parent="Xsh-7NW97KkTC2KVR-sa-6" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;" value="3.3 V" vertex="1">
+        <mxCell id="Xsh-7NW97KkTC2KVR-sa-13" connectable="0" parent="Xsh-7NW97KkTC2KVR-sa-6" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;" value="VCC" vertex="1">
           <mxGeometry relative="1" x="0.606" as="geometry">
             <mxPoint as="offset" />
           </mxGeometry>
@@ -46,7 +49,20 @@
           <mxGeometry height="80" width="160" x="40" y="320" as="geometry" />
         </mxCell>
         <mxCell id="Xsh-7NW97KkTC2KVR-sa-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="Gateway" vertex="1">
-          <mxGeometry height="80" width="160" x="480" y="200" as="geometry" />
+          <mxGeometry height="80" width="160" x="550" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="h_lV6EA3VIGj4B8JHDCl-3" edge="1" parent="1" source="Xsh-7NW97KkTC2KVR-sa-1" style="endArrow=classic;startArrow=classic;html=1;rounded=0;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" target="Xsh-7NW97KkTC2KVR-sa-2" value="I2C">
+          <mxGeometry height="50" relative="1" width="50" x="0.6923" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="360" y="100" />
+            </Array>
+            <mxPoint x="260" y="110" as="sourcePoint" />
+            <mxPoint x="430" y="100" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="h_lV6EA3VIGj4B8JHDCl-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=15;" value="Sensor Node" vertex="1">
+          <mxGeometry height="30" width="60" x="400" y="50" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>

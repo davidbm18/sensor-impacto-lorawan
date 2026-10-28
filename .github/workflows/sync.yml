@@ -2,7 +2,7 @@ name: Mirror to Projeto-EBP
 
 on:
   push:
-    branches:
+    branches: 
       - main
       - master
 
@@ -14,7 +14,8 @@ jobs:
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
+          persist-credentials: false
 
       - name: Push to Secondary Repository
         run: |
-          git push --prune --force https://${{ secrets.SYNC_TOKEN }}@github.com/Nuno16J/Projeto-EBP.git HEAD:main
+          git push --prune --force https://x-access-token:${{ secrets.SYNC_TOKEN }}@github.com/Nuno16J/Projeto-EBP.git HEAD:main

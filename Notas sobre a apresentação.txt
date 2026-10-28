@@ -1,0 +1,7 @@
+Muita Informação nas Tabelas (slides 8 9 10)
+
+Na Tabela dos Custo colocar se é uma unidade ou se são por x unidades
+
+Não travar/hesitar ao apresentar 
+
+Pergunta qualquer sobre a comunicação LoRa (espera da confirmação da questão) - Payload, método de envio de dados

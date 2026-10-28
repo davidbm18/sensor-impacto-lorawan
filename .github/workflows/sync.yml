@@ -1,0 +1,20 @@
+name: Mirror to Projeto-EBP
+
+on:
+  push:
+    branches:
+      - main
+      - master
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Source Code
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Push to Secondary Repository
+        run: |
+          git push --prune --force https://${{ secrets.SYNC_TOKEN }}@github.com/Nuno16J/Projeto-EBP.git HEAD:main

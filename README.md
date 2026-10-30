@@ -17,7 +17,8 @@
 ├── Datasheets                              # Documentação técnica e especificações
 ├── Estudo Inicial                          # Análise de estado da arte, requisitos e estudos preliminares
 ├── Proposta Inicial                        # PVD sobre o projeto
-└── README.md                               # Visão geral do projeto
+├── Calculadora_LoRaWAN_ToA_PowerBudget     # Calculadora Completa para o Consumo Energético
+└── README                                  # Visão geral do projeto
 ```
 ---
 

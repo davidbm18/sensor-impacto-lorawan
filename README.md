@@ -12,8 +12,7 @@
 
 ```text
 ├── Aplicação Leitura cmd                   # Código para captar informação da TTN dos sensores de teste
-├── Apresentação_4_11                       # Apresentação e Coisas para a mesma
-├── Apresentações/Apresentação_14_10        # Apresentação e Coisas para a mesma
+├── Apresentações                           # Pastas com as várias apresentações e documentos utilizados
 ├── Datasheets                              # Documentação técnica e especificações
 ├── Estudo Inicial                          # Análise de estado da arte, requisitos e estudos preliminares
 ├── Proposta Inicial                        # PVD sobre o projeto

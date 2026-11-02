@@ -1,0 +1,82 @@
+function decodeUplink(input) {
+    var bytes = input.bytes;
+    var fPort = input.fPort;
+    var data = {};
+    var errors = [];
+
+    // Converte uint8 para int8 com sinal (complemento para 2)
+    function toSignedInt8(b) {
+        return (b > 127) ? (b - 256) : b;
+    }
+
+    // Leitura Little-Endian de 16 bits não assinado (uint16_t)
+    function readUint16LE(offset) {
+        return bytes[offset] | (bytes[offset + 1] << 8);
+    }
+
+    // Leitura Little-Endian de 16 bits com sinal (int16_t, complemento para 2)
+    function readInt16LE(offset) {
+        var val = bytes[offset] | (bytes[offset + 1] << 8);
+        return (val & 0x8000) ? (val - 0x10000) : val;
+    }
+
+    // Tratamento de temperatura com valor sentinela 0x7F (+127 °C = N/A)
+    function decodeTemp(b) {
+        return (b === 0x7F) ? null : toSignedInt8(b);
+    }
+
+    switch (fPort) {
+        case 1: // Heartbeat (6 Bytes)
+            if (bytes.length !== 6) {
+                errors.push("Payload Heartbeat inválido: esperado 6 bytes");
+                break;
+            }
+            data.message_type = "HEARTBEAT";
+            data.vbatt_mv = readUint16LE(0);
+            data.vbatt_v = parseFloat((data.vbatt_mv / 1000.0).toFixed(3));
+            data.soc_percent = bytes[2];
+            data.temp_ext_c = decodeTemp(bytes[3]);
+            data.temp_int_c = decodeTemp(bytes[4]);
+
+            // Descodificação do Byte de Diagnóstico (Byte 5)
+            var diag = bytes[5];
+            data.heartbeat_counter = diag & 0x0F;                // Bits 0-3: Contador circular (0 a 15)
+            data.low_battery_alert = Boolean(diag & (1 << 4));   // Bit 4: Alerta de bateria fraca (< 2.4V)
+            data.sensor_i2c_error  = Boolean(diag & (1 << 5));   // Bit 5: Erro I2C no acelerómetro (LIS2DW12)
+            data.nfc_eeprom_error  = Boolean(diag & (1 << 6));   // Bit 6: Erro de comunicação/acesso NFC (ST25DV)
+            data.rfu_bit7          = (diag >> 7) & 0x01;         // Bit 7: Reservado para expansão futura (RFU)
+            break;
+
+        case 2: // Alarme de Impacto (12 Bytes)
+            if (bytes.length !== 12) {
+                errors.push("Payload Impacto inválido: esperado 12 bytes");
+                break;
+            }
+            data.message_type = "IMPACT_ALARM";
+            data.vbatt_mv = readUint16LE(0);
+            data.vbatt_v = parseFloat((data.vbatt_mv / 1000.0).toFixed(3));
+            data.soc_percent = bytes[2];
+            data.temp_ext_c = decodeTemp(bytes[3]);
+            data.temp_int_c = decodeTemp(bytes[4]);
+
+            // Acelerações em int16_t (Little-Endian) com resolução de 1 mg/LSB (0.001 g)
+            data.accel_x_g = parseFloat((readInt16LE(5) / 1000.0).toFixed(3));
+            data.accel_y_g = parseFloat((readInt16LE(7) / 1000.0).toFixed(3));
+            data.accel_z_g = parseFloat((readInt16LE(9) / 1000.0).toFixed(3));
+
+            // Magnitude resultante do choque mecânico: sqrt(x² + y² + z²)
+            var ax = data.accel_x_g;
+            var ay = data.accel_y_g;
+            var az = data.accel_z_g;
+            data.accel_magnitude_g = parseFloat(Math.sqrt(ax * ax + ay * ay + az * az).toFixed(3));
+
+            data.event_id = bytes[11];
+            break;
+
+        default:
+            errors.push("FPort não suportada: " + fPort);
+            break;
+    }
+
+    return { data: data, errors: errors };
+}

@@ -19,6 +19,7 @@
 ├── Proposta Inicial                         # PVD sobre o projeto
 ├── Calculadora_LoRaWAN_ToA_PowerBudget.xlsm # Calculadora Completa para o Consumo Energético
 └── README.md                                # Visão geral do projeto
+```
 ---
 
 ## 👥 Equipa

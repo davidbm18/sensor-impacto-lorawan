@@ -17,7 +17,7 @@
 ├── Estudo Inicial                           # Análise de estado da arte, requisitos e estudos preliminares
 ├── Phases Documentation                     # Documentação estruturada das fases de desenvolvimento (Inception, Elaboration)
 ├── Proposta Inicial                         # PVD sobre o projeto
-├── Calculadora_LoRaWAN_ToA_PowerBudget.xlsm # Calculadora Completa para o Consumo Energético
+├── Calculadora_LoRaWAN_ToA_PowerBudget.xlsm # Calculadora Completa para o envio LoRa
 └── README.md                                # Visão geral do projeto
 ```
 ---

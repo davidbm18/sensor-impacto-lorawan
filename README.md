@@ -11,14 +11,14 @@
 ## 📂 Estrutura do Repositório
 
 ```text
-├── Aplicação Leitura cmd                   # Código para captar informação da TTN dos sensores de teste
-├── Apresentações                           # Pastas com as várias apresentações e documentos utilizados
-├── Datasheets                              # Documentação técnica e especificações
-├── Estudo Inicial                          # Análise de estado da arte, requisitos e estudos preliminares
-├── Proposta Inicial                        # PVD sobre o projeto
-├── Calculadora_LoRaWAN_ToA_PowerBudget     # Calculadora Completa para o Consumo Energético
-└── README                                  # Visão geral do projeto
-```
+├── Aplicação Leitura cmd                    # Código para captar informação da TTN dos sensores de teste
+├── Apresentações                            # Pastas com as várias apresentações e documentos utilizados
+├── Datasheets                               # Documentação técnica e especificações
+├── Estudo Inicial                           # Análise de estado da arte, requisitos e estudos preliminares
+├── Phases Documentation                     # Documentação estruturada das fases de desenvolvimento (Inception, Elaboration)
+├── Proposta Inicial                         # PVD sobre o projeto
+├── Calculadora_LoRaWAN_ToA_PowerBudget.xlsm # Calculadora Completa para o Consumo Energético
+└── README.md                                # Visão geral do projeto
 ---
 
 ## 👥 Equipa

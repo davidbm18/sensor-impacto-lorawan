@@ -1,0 +1,108 @@
+#include <Wire.h>
+#include <PN532_I2C.h>
+#include <PN532.h>
+#include <NfcAdapter.h>
+
+PN532_I2C pn532_i2c(Wire);
+NfcAdapter nfc(pn532_i2c);
+
+// Dados simulados do Impact Sensor
+String sensorID = "123456";
+float temperature = 25.3;
+int batteryLevel = 85;
+float lastImpact = 2.4;
+int impactCount = 3;
+
+String loraStatus = "OK";
+String sensorStatus = "OK";
+
+bool written = false;
+
+void setup() {
+
+    Serial.begin(115200);
+
+    Wire.begin(21, 22);
+
+    nfc.begin();
+
+    Serial.println("Impact Sensor - NFC");
+    Serial.println("Modo de demonstracao");
+    Serial.println("Aproxime a tag NFC...");
+}
+
+void loop() {
+
+    if (!written) {
+
+        if (nfc.tagPresent(1000)) {
+
+            Serial.println("Tag NFC detetada!");
+
+            // Construir mensagem com os dados
+            String data = "";
+
+            data += "IMPACT SENSOR - DEMO\n";
+            data += "ID: " + sensorID + "\n";
+
+            data += "Temp: ";
+            data += String(temperature, 1);
+            data += " C\n";
+
+            data += "Battery: ";
+            data += String(batteryLevel);
+            data += "%\n";
+
+            data += "Last impact: ";
+            data += String(lastImpact, 1);
+            data += " g\n";
+
+            data += "Impacts: ";
+            data += String(impactCount);
+            data += "\n";
+
+            data += "LoRa: " + loraStatus + "\n";
+            data += "Status: " + sensorStatus;
+
+            // Criar mensagem NDEF
+            NdefMessage message;
+
+            message.addTextRecord(data);
+
+            // Escrever na etiqueta NFC
+            if (nfc.write(message)) {
+
+                Serial.println("Escrita NFC concluida!");
+                Serial.println("--------------------");
+                Serial.println(data);
+                Serial.println("--------------------");
+
+                written = true;
+
+                Serial.println("Pode retirar a tag.");
+                Serial.println("Envie u para atualizar.");
+
+            } else {
+
+                Serial.println("Erro na escrita NFC!");
+
+                delay(2000);
+            }
+        }
+    }
+
+    // Permitir uma nova escrita pelo Serial Monitor
+    if (Serial.available()) {
+
+        char command = Serial.read();
+
+        if (command == 'u') {
+
+            written = false;
+
+            Serial.println("A aguardar tag para atualizar...");
+        }
+    }
+
+    delay(200);
+}
